@@ -1,0 +1,15 @@
+test,failures
+"unique key (task, item, annotator) after cleaning",0.0
+no duplicate left in clean tables,0.0
+duplicates removed = 120,0.0
+every duplicate is an exact same-instant copy,0.0
+left + right = 100% for each annotator,0.0
+n >= 30 behind every position-bias rate,0.0
+n >= 30 behind every gold accuracy rate,0.0
+n >= 30 behind every Simpson cell,0.0
+n >= 30 behind every drift rate,0.0
+n >= 30 behind A11 leak rates,0.0
+every judgement has a guideline version matching its date,0.0
+weekly hours within the 10 h cap,0.0
+"gold items = 10% of items (142 of 1,422)",0.0
+durations between 30 and 120 s,0.0

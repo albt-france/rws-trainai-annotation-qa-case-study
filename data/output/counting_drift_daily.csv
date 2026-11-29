@@ -1,0 +1,57 @@
+work_date,grp,n,mean_error
+2026-10-05,flagged after v2,11,0.272727
+2026-10-05,others,32,0.0
+2026-10-06,flagged after v2,9,0.0
+2026-10-06,others,37,0.081081
+2026-10-07,flagged after v2,25,0.08
+2026-10-07,others,42,0.119048
+2026-10-08,flagged after v2,12,0.0
+2026-10-08,others,44,0.068182
+2026-10-09,flagged after v2,14,0.0
+2026-10-09,others,26,0.0
+2026-10-10,flagged after v2,23,0.173913
+2026-10-10,others,39,0.051282
+2026-10-11,flagged after v2,33,0.0
+2026-10-11,others,48,0.125
+2026-10-12,flagged after v2,12,0.166667
+2026-10-12,others,47,0.234043
+2026-10-13,flagged after v2,10,0.0
+2026-10-13,others,53,0.075472
+2026-10-14,flagged after v2,18,0.055556
+2026-10-14,others,27,0.148148
+2026-10-15,flagged after v2,20,0.15
+2026-10-15,others,38,0.078947
+2026-10-16,flagged after v2,4,0.0
+2026-10-16,others,47,0.191489
+2026-10-17,flagged after v2,19,0.0
+2026-10-17,others,38,0.131579
+2026-10-18,flagged after v2,11,0.272727
+2026-10-18,others,27,-0.037037
+2026-10-19,flagged after v2,15,0.933333
+2026-10-19,others,43,-0.046512
+2026-10-20,flagged after v2,15,1.066667
+2026-10-20,others,38,0.236842
+2026-10-21,flagged after v2,18,1.0
+2026-10-21,others,26,0.115385
+2026-10-22,flagged after v2,24,1.083333
+2026-10-22,others,50,0.1
+2026-10-23,flagged after v2,16,1.0
+2026-10-23,others,36,0.055556
+2026-10-24,flagged after v2,18,1.111111
+2026-10-24,others,45,0.066667
+2026-10-25,flagged after v2,14,1.0
+2026-10-25,others,53,0.075472
+2026-10-26,flagged after v2,17,1.0
+2026-10-26,others,50,0.02
+2026-10-27,flagged after v2,13,1.076923
+2026-10-27,others,53,0.075472
+2026-10-28,flagged after v2,8,1.25
+2026-10-28,others,20,0.0
+2026-10-29,flagged after v2,11,1.0
+2026-10-29,others,35,0.028571
+2026-10-30,flagged after v2,13,1.076923
+2026-10-30,others,48,0.041667
+2026-10-31,flagged after v2,21,1.047619
+2026-10-31,others,78,0.064103
+2026-11-01,flagged after v2,16,1.0625
+2026-11-01,others,44,0.136364

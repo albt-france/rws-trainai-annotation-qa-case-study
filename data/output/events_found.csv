@@ -1,0 +1,7 @@
+event_id,event,detected,evidence,decision,matches_truth
+1,position bias,A07,"A07: 68% left (95% CI 62%-74%, n=247)","escalated: recalibrate, re-check its pairs",True
+2,false signal,2026-10-14,"pairwise kappa 0.43 on 14 items, 95% CI 0.06-0.80 covers baseline 0.76",not escalated,True
+3,duplicates,120 rows,counting W3: 30; labels W3: 30; pairwise W3: 60 (same instant written with +01:00 after the DST change),"removed in staging, logged (DI-01)",True
+4,guideline drift,A02;A05;A10,A02: mean error +1.01 after v2; A05: mean error +1.09 after v2; A10: mean error +1.04 after v2,"escalated: re-brief on v2, recount their v2 items",True
+5,Simpson's paradox,A03 vs A09,overall A03 80% vs A09 75%; easy 93% vs 95%; hard 63% vs 68%,"compare annotators within difficulty, not overall",True
+6,information leak,A11,A11: 100% on hinted gold (n=45) vs 74% elsewhere (n=94),hinted items excluded from gold accuracy; remove qa_hint from the export,True

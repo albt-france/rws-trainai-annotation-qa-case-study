@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RWS TrainAI - French annotation QA case study</title>
+<style>
+body { margin:0; font-family:'Segoe UI', Arial, sans-serif; background:#EEEBE5; color:#0B0B0B; min-height:100vh; display:flex; flex-direction:column; }
+main { flex:1; max-width:860px; margin:0 auto; padding:64px 24px 32px; }
+h1 { font-size:30px; line-height:1.2; margin:0 0 12px; } p { color:#52514E; font-size:16px; line-height:1.55; }
+.buttons { display:flex; gap:14px; flex-wrap:wrap; margin:28px 0; }
+a.btn { display:inline-block; padding:14px 22px; border-radius:8px; font-weight:600; text-decoration:none; font-size:16px; }
+a.primary { background:#2A78D6; color:#fff; } a.secondary { background:#fff; color:#0B0B0B; border:1px solid #E1E0D9; }
+.card { background:#fff; border:1px solid #E1E0D9; border-radius:8px; padding:16px 20px; } .card li { color:#2B2A27; line-height:1.6; }
+footer { text-align:center; font-size:12px; color:#898781; padding:18px; }
+</style></head><body><main>
+<h1>RWS TrainAI: what a French AI data specialist should check before a judgement counts</h1>
+<p>An independent case study for the RWS TrainAI "AI Data Specialist - French" posting. Real part: RWS facts as stated by RWS, the RWS Lever job board,
+Eurostat AI adoption and 1,422 French items of the public Aya dataset. Simulated part: 12 fictitious annotators on pairwise, counting and labelling tasks for 4 weeks.</p>
+<div class="buttons"><a class="btn primary" href="report/rws_annotation_qa_case_study.pdf">Read the report (PDF)</a>
+<a class="btn secondary" href="dashboard/">Open the interactive dashboard</a></div>
+<div class="card"><ul>
+<li>Clean the export first: 120 duplicated rows came from a re-export after the clock change.</li>
+<li>Hide the answer: a leaked hint column inflated one annotator's gold accuracy from 74% to 100%.</li>
+<li>Check position, drift and difficulty per person; do not escalate a 14-item batch.</li></ul></div>
+</main><footer>Independent case study based on public data · not affiliated with or endorsed by RWS</footer></body></html>

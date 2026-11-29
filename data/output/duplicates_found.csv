@@ -1,0 +1,4 @@
+task,week,utc_offset_written,duplicate_rows_removed
+counting,W3,+01:00,30
+labels,W3,+01:00,30
+pairwise,W3,+01:00,60

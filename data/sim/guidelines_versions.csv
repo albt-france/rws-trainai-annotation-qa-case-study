@@ -1,0 +1,3 @@
+version,valid_from,valid_to,counting_rule
+v1,2026-10-05,2026-10-18,"Count every sentence of the output, including its opening line."
+v2,2026-10-19,2026-11-01,Count every sentence of the output except its opening line (e.g. 'Voici ...:').

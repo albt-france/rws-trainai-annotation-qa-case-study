@@ -1,0 +1,4 @@
+task,n,accuracy
+counting,500,0.758
+labels,500,0.884
+pairwise,500,0.936

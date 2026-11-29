@@ -1,0 +1,143 @@
+item_id,difficulty,better_output,count_output,gold_count_v1,gold_count_v2,label_output,gold_label
+I1052,hard,I1052-o2,I1052-o1,4,3,I1052-o2,fluent
+I0831,easy,I0831-o1,I0831-o1,2,1,I0831-o1,fluent
+I0607,easy,I0607-o1,I0607-o1,5,4,I0607-o2,off-topic
+I1151,easy,I1151-o2,I1151-o2,4,3,I1151-o1,minor issues
+I0227,easy,I0227-o1,I0227-o3,9,8,I0227-o2,minor issues
+I0118,hard,I0118-o1,I0118-o1,6,5,I0118-o2,minor issues
+I0209,easy,I0209-o2,I0209-o1,4,3,I0209-o1,minor issues
+I0554,easy,I0554-o1,I0554-o2,4,3,I0554-o1,fluent
+I0180,hard,I0180-o2,I0180-o1,9,8,I0180-o2,fluent
+I1116,hard,I1116-o2,I1116-o3,4,3,I1116-o2,fluent
+I0183,hard,I0183-o1,I0183-o2,3,2,I0183-o1,fluent
+I0998,easy,I0998-o2,I0998-o1,2,1,I0998-o2,fluent
+I0642,hard,I0642-o1,I0642-o1,3,2,I0642-o1,fluent
+I1071,hard,I1071-o3,I1071-o1,4,3,I1071-o3,fluent
+I0962,hard,I0962-o1,I0962-o1,6,5,I0962-o2,wrong register
+I0695,hard,I0695-o3,I0695-o1,5,4,I0695-o3,fluent
+I0889,hard,I0889-o2,I0889-o3,4,3,I0889-o2,fluent
+I0726,hard,I0726-o3,I0726-o1,4,3,I0726-o1,wrong register
+I1374,hard,I1374-o2,I1374-o2,4,3,I1374-o2,fluent
+I1030,easy,I1030-o2,I1030-o2,3,2,I1030-o2,fluent
+I0621,hard,I0621-o1,I0621-o1,8,7,I0621-o2,minor issues
+I0462,easy,I0462-o1,I0462-o3,3,2,I0462-o1,fluent
+I0121,hard,I0121-o1,I0121-o1,2,1,I0121-o2,factual error
+I1380,hard,I1380-o1,I1380-o2,2,1,I1380-o2,wrong register
+I0031,hard,I0031-o2,I0031-o3,3,2,I0031-o1,wrong register
+I0286,easy,I0286-o2,I0286-o2,2,1,I0286-o2,fluent
+I0995,easy,I0995-o2,I0995-o3,3,2,I0995-o1,minor issues
+I0875,easy,I0875-o1,I0875-o2,8,7,I0875-o3,factual error
+I0862,hard,I0862-o2,I0862-o1,4,3,I0862-o2,fluent
+I0472,hard,I0472-o2,I0472-o1,4,3,I0472-o2,fluent
+I0699,easy,I0699-o1,I0699-o3,5,4,I0699-o1,fluent
+I0040,hard,I0040-o1,I0040-o2,5,4,I0040-o2,wrong register
+I1294,easy,I1294-o1,I1294-o2,2,1,I1294-o2,minor issues
+I0204,hard,I0204-o1,I0204-o1,3,2,I0204-o2,wrong register
+I0594,hard,I0594-o2,I0594-o2,2,1,I0594-o1,minor issues
+I0890,easy,I0890-o1,I0890-o2,2,1,I0890-o2,minor issues
+I0220,easy,I0220-o2,I0220-o1,2,1,I0220-o1,off-topic
+I0237,hard,I0237-o1,I0237-o2,3,2,I0237-o2,minor issues
+I1368,easy,I1368-o1,I1368-o2,3,2,I1368-o2,minor issues
+I0752,hard,I0752-o1,I0752-o1,4,3,I0752-o2,wrong register
+I1256,hard,I1256-o2,I1256-o1,4,3,I1256-o3,minor issues
+I1333,hard,I1333-o2,I1333-o1,3,2,I1333-o2,fluent
+I0332,hard,I0332-o2,I0332-o2,9,8,I0332-o2,fluent
+I0365,hard,I0365-o2,I0365-o1,2,1,I0365-o2,fluent
+I1167,hard,I1167-o1,I1167-o1,3,2,I1167-o2,wrong register
+I0164,hard,I0164-o1,I0164-o2,3,2,I0164-o1,fluent
+I0969,easy,I0969-o1,I0969-o1,3,2,I0969-o1,fluent
+I0694,hard,I0694-o2,I0694-o1,3,2,I0694-o2,fluent
+I0903,easy,I0903-o1,I0903-o1,4,3,I0903-o1,fluent
+I0403,hard,I0403-o2,I0403-o1,5,4,I0403-o2,fluent
+I0400,easy,I0400-o1,I0400-o1,3,2,I0400-o1,fluent
+I0143,hard,I0143-o1,I0143-o1,4,3,I0143-o1,fluent
+I0373,easy,I0373-o1,I0373-o1,3,2,I0373-o2,minor issues
+I0009,easy,I0009-o2,I0009-o3,4,3,I0009-o3,factual error
+I0316,hard,I0316-o2,I0316-o1,2,1,I0316-o1,factual error
+I1072,easy,I1072-o3,I1072-o2,2,1,I1072-o1,off-topic
+I1359,hard,I1359-o2,I1359-o3,4,3,I1359-o2,fluent
+I0912,hard,I0912-o1,I0912-o2,3,2,I0912-o1,fluent
+I0753,hard,I0753-o2,I0753-o2,2,1,I0753-o1,wrong register
+I1352,easy,I1352-o1,I1352-o2,3,2,I1352-o2,minor issues
+I0849,hard,I0849-o1,I0849-o2,8,7,I0849-o2,wrong register
+I0258,easy,I0258-o1,I0258-o1,5,4,I0258-o2,minor issues
+I1166,hard,I1166-o1,I1166-o1,3,2,I1166-o2,factual error
+I0383,hard,I0383-o2,I0383-o2,2,1,I0383-o2,fluent
+I0415,hard,I0415-o1,I0415-o1,3,2,I0415-o2,factual error
+I0522,easy,I0522-o2,I0522-o1,5,4,I0522-o1,minor issues
+I1002,hard,I1002-o2,I1002-o1,5,4,I1002-o1,factual error
+I1043,hard,I1043-o1,I1043-o1,9,8,I1043-o1,fluent
+I0504,hard,I0504-o3,I0504-o1,10,9,I0504-o3,fluent
+I1075,hard,I1075-o1,I1075-o2,3,2,I1075-o2,wrong register
+I0769,hard,I0769-o2,I0769-o2,4,3,I0769-o1,factual error
+I0536,hard,I0536-o2,I0536-o1,4,3,I0536-o3,minor issues
+I0942,easy,I0942-o3,I0942-o3,5,4,I0942-o1,minor issues
+I0563,hard,I0563-o3,I0563-o1,6,5,I0563-o2,minor issues
+I1044,hard,I1044-o2,I1044-o3,3,2,I1044-o1,factual error
+I0443,hard,I0443-o1,I0443-o2,4,3,I0443-o1,fluent
+I0122,hard,I0122-o1,I0122-o2,4,3,I0122-o1,fluent
+I0510,hard,I0510-o1,I0510-o1,3,2,I0510-o1,fluent
+I1254,hard,I1254-o2,I1254-o1,3,2,I1254-o2,fluent
+I0590,hard,I0590-o3,I0590-o1,6,5,I0590-o1,minor issues
+I0762,hard,I0762-o1,I0762-o2,4,3,I0762-o1,fluent
+I1314,easy,I1314-o1,I1314-o1,5,4,I1314-o2,off-topic
+I0560,hard,I0560-o1,I0560-o1,3,2,I0560-o1,fluent
+I0103,hard,I0103-o1,I0103-o2,3,2,I0103-o2,factual error
+I0927,easy,I0927-o2,I0927-o2,4,3,I0927-o2,fluent
+I0975,hard,I0975-o1,I0975-o1,4,3,I0975-o2,factual error
+I0519,hard,I0519-o1,I0519-o1,2,1,I0519-o2,factual error
+I0078,hard,I0078-o2,I0078-o1,3,2,I0078-o1,factual error
+I0229,easy,I0229-o3,I0229-o1,3,2,I0229-o3,fluent
+I0149,hard,I0149-o2,I0149-o2,9,8,I0149-o2,fluent
+I0565,hard,I0565-o1,I0565-o1,3,2,I0565-o2,wrong register
+I0287,easy,I0287-o1,I0287-o2,6,5,I0287-o2,minor issues
+I1033,easy,I1033-o1,I1033-o1,2,1,I1033-o1,fluent
+I0424,easy,I0424-o1,I0424-o2,2,1,I0424-o1,fluent
+I1228,hard,I1228-o1,I1228-o3,3,2,I1228-o3,minor issues
+I0410,easy,I0410-o2,I0410-o1,4,3,I0410-o2,fluent
+I1088,hard,I1088-o3,I1088-o2,2,1,I1088-o1,factual error
+I1066,hard,I1066-o3,I1066-o1,2,1,I1066-o2,minor issues
+I0094,hard,I0094-o1,I0094-o1,2,1,I0094-o1,fluent
+I0872,hard,I0872-o1,I0872-o2,11,10,I0872-o1,fluent
+I0886,hard,I0886-o1,I0886-o1,4,3,I0886-o1,fluent
+I0599,hard,I0599-o1,I0599-o2,5,4,I0599-o2,wrong register
+I0584,easy,I0584-o1,I0584-o2,3,2,I0584-o3,wrong register
+I0878,hard,I0878-o3,I0878-o1,4,3,I0878-o2,minor issues
+I0755,hard,I0755-o1,I0755-o2,2,1,I0755-o2,factual error
+I1093,hard,I1093-o1,I1093-o2,3,2,I1093-o3,minor issues
+I1025,hard,I1025-o1,I1025-o2,3,2,I1025-o2,wrong register
+I0742,easy,I0742-o2,I0742-o1,3,2,I0742-o2,fluent
+I0468,easy,I0468-o1,I0468-o2,4,3,I0468-o2,minor issues
+I0668,hard,I0668-o2,I0668-o2,5,4,I0668-o1,minor issues
+I1351,hard,I1351-o2,I1351-o1,4,3,I1351-o1,wrong register
+I0464,hard,I0464-o2,I0464-o2,5,4,I0464-o2,fluent
+I0170,hard,I0170-o3,I0170-o3,6,5,I0170-o2,factual error
+I0735,hard,I0735-o1,I0735-o1,3,2,I0735-o2,factual error
+I1212,easy,I1212-o3,I1212-o3,5,4,I1212-o1,minor issues
+I0628,hard,I0628-o2,I0628-o2,2,1,I0628-o2,fluent
+I1023,hard,I1023-o2,I1023-o1,4,3,I1023-o1,minor issues
+I1410,easy,I1410-o2,I1410-o3,3,2,I1410-o1,minor issues
+I0479,easy,I0479-o3,I0479-o1,6,5,I0479-o2,wrong register
+I0047,hard,I0047-o1,I0047-o1,2,1,I0047-o3,off-topic
+I0813,hard,I0813-o1,I0813-o1,4,3,I0813-o2,factual error
+I1158,hard,I1158-o3,I1158-o2,2,1,I1158-o1,minor issues
+I0625,easy,I0625-o3,I0625-o3,5,4,I0625-o1,minor issues
+I0609,hard,I0609-o1,I0609-o2,3,2,I0609-o1,fluent
+I1067,hard,I1067-o1,I1067-o2,3,2,I1067-o2,wrong register
+I0049,hard,I0049-o2,I0049-o1,2,1,I0049-o1,minor issues
+I0593,easy,I0593-o2,I0593-o2,11,10,I0593-o1,minor issues
+I1015,easy,I1015-o3,I1015-o2,3,2,I1015-o3,fluent
+I0120,hard,I0120-o1,I0120-o1,3,2,I0120-o1,fluent
+I0483,hard,I0483-o1,I0483-o1,4,3,I0483-o1,fluent
+I0324,hard,I0324-o3,I0324-o1,3,2,I0324-o1,factual error
+I0575,hard,I0575-o3,I0575-o3,3,2,I0575-o3,fluent
+I0904,easy,I0904-o2,I0904-o2,3,2,I0904-o1,off-topic
+I1169,hard,I1169-o2,I1169-o2,4,3,I1169-o1,wrong register
+I0165,hard,I0165-o1,I0165-o1,3,2,I0165-o1,fluent
+I0375,hard,I0375-o1,I0375-o3,2,1,I0375-o3,minor issues
+I0854,hard,I0854-o2,I0854-o1,3,2,I0854-o2,fluent
+I1120,easy,I1120-o2,I1120-o1,4,3,I1120-o1,minor issues
+I0309,hard,I0309-o2,I0309-o3,4,3,I0309-o1,factual error
+I1140,easy,I1140-o2,I1140-o1,3,2,I1140-o1,minor issues
+I0693,easy,I0693-o2,I0693-o2,3,2,I0693-o2,fluent
+I0758,hard,I0758-o1,I0758-o2,4,3,I0758-o1,fluent

@@ -1,0 +1,95 @@
+{
+ "collected": "29 Nov 2026",
+ "board_postings": 145,
+ "board_trainai": 145,
+ "families": {
+  "Search Engine Evaluator": 41,
+  "AI Data Specialist": 32,
+  "AI Voice Recording Contributor": 17,
+  "Linguistic & quality evaluation": 17,
+  "Subject Matter Expert": 14,
+  "AI Conversation roles": 14,
+  "Legal Annotator": 9,
+  "Other TrainAI roles": 1
+ },
+ "years": {
+  "2024": 9,
+  "2025": 10,
+  "2026": 126
+ },
+ "french_postings": 8,
+ "posting_created": "2025-11-20",
+ "eu_ai": {
+  "2021": 7.65,
+  "2023": 8.06,
+  "2024": 13.48,
+  "2025": 19.95
+ },
+ "fr_ai": {
+  "2021": 6.67,
+  "2023": 5.88,
+  "2024": 9.91,
+  "2025": 18.16
+ },
+ "aya_items": 1422,
+ "aya_original": 1001,
+ "aya_median_words": 52,
+ "judgements": 6132,
+ "exported_rows": 6252,
+ "judgements_by_task": {
+  "counting": 1604,
+  "labels": 1604,
+  "pairwise": 2924
+ },
+ "duplicates": 120,
+ "a07_left": 0.680162,
+ "a07_lo": 0.619617,
+ "a07_hi": 0.735189,
+ "a07_n": 247,
+ "fake_day": "2026-10-14",
+ "fake_kappa": 0.4269,
+ "fake_n": 14,
+ "fake_lo": 0.0572,
+ "fake_hi": 0.7981,
+ "pair_baseline": 0.7611,
+ "drift_annotators": [
+  "A02",
+  "A05",
+  "A10"
+ ],
+ "drift_errors": [
+  1.011765,
+  1.089744,
+  1.035714
+ ],
+ "counting_week_kappa": {
+  "2026-10-05": 0.74,
+  "2026-10-12": 0.78,
+  "2026-10-19": 0.37,
+  "2026-10-26": 0.43
+ },
+ "simpson": {
+  "A03_all": 0.8,
+  "A03_easy": 0.932203,
+  "A03_hard": 0.630435,
+  "A09_all": 0.751553,
+  "A09_easy": 0.953488,
+  "A09_hard": 0.677966
+ },
+ "a11_hinted": 1.0,
+ "a11_unhinted": 0.744681,
+ "a11_rank_clean": 12,
+ "a11_rank_with_hint": 7,
+ "kappa": {
+  "pairwise": 0.7611,
+  "counting": 0.5742,
+  "labels": 0.739
+ },
+ "alpha": {
+  "pairwise": 0.7593,
+  "counting": 0.9432,
+  "labels": 0.7401
+ },
+ "escalated_days": 0,
+ "escalated_weeks": 2
+}

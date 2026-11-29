@@ -1,0 +1,4 @@
+task,judgements,items,annotators,first_day,last_day
+counting,1604,440,12,2026-10-05,2026-11-01
+labels,1604,440,12,2026-10-05,2026-11-01
+pairwise,2924,880,12,2026-10-05,2026-11-01

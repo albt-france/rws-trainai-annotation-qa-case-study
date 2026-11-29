@@ -1,0 +1,6 @@
+{
+ "license": "apache-2.0",
+ "french_rows": 1422,
+ "train_rows": 202362,
+ "test_rows": 1750
+}

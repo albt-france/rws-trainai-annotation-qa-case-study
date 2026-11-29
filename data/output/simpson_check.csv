@@ -1,0 +1,7 @@
+annotator_id,difficulty,n,accuracy
+A03,all,105,0.8
+A09,all,161,0.751553
+A03,easy,59,0.932203
+A09,easy,43,0.953488
+A03,hard,46,0.630435
+A09,hard,118,0.677966

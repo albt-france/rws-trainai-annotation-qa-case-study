@@ -1,0 +1,13 @@
+task,period_start,items,kappa,kappa_lo,kappa_hi,kappa_hi_adjusted,baseline,escalate,decision
+pairwise,2026-10-05,226,0.7,0.6239,0.7729,0.7965,0.7611,False,within normal range
+pairwise,2026-10-12,206,0.7737,0.7021,0.8419,0.8553,0.7611,False,within normal range
+pairwise,2026-10-19,224,0.8114,0.751,0.8637,0.8812,0.7611,False,within normal range
+pairwise,2026-10-26,224,0.7523,0.6816,0.8134,0.8293,0.7611,False,within normal range
+counting,2026-10-05,111,0.742,0.673,0.8027,0.8196,0.5742,False,within normal range
+counting,2026-10-12,101,0.7782,0.7042,0.841,0.8534,0.5742,False,within normal range
+counting,2026-10-19,111,0.3652,0.3015,0.4185,0.4397,0.5742,True,escalate: significantly below baseline
+counting,2026-10-26,117,0.4324,0.3672,0.4938,0.5068,0.5742,True,escalate: significantly below baseline
+labels,2026-10-05,120,0.6948,0.6133,0.7636,0.7801,0.739,False,within normal range
+labels,2026-10-12,98,0.7424,0.6487,0.8205,0.839,0.739,False,within normal range
+labels,2026-10-19,113,0.7658,0.6907,0.8315,0.8489,0.739,False,within normal range
+labels,2026-10-26,109,0.7394,0.6628,0.8134,0.8289,0.739,False,within normal range

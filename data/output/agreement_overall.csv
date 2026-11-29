@@ -1,0 +1,4 @@
+task,items,kappa,kappa_lo,kappa_hi,krippendorff_alpha,alpha_level
+pairwise,880,0.7611,0.7271,0.7943,0.7593,nominal
+counting,440,0.5742,0.5357,0.6132,0.9432,interval
+labels,440,0.739,0.702,0.7758,0.7401,nominal
