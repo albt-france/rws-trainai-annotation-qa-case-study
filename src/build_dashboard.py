@@ -1,4 +1,4 @@
-"""Build the light interactive dashboard: site/dashboard/index.html (3 tabs, Plotly from its official CDN, data embedded).
+"""Build the light interactive dashboard: site/dashboard/index.html (4 tabs, Plotly from its official CDN, data embedded).
 
     python src/build_dashboard.py
 """
@@ -33,6 +33,7 @@ def data():
         "simpson": rec(OUT / "simpson_check.csv"),
         "leak": rec(OUT / "leak_check.csv"),
         "events": rec(OUT / "events_found.csv", ["event", "detected", "evidence", "decision"]),
+        "sample": json.loads(pd.read_csv(ROOT / "data" / "annotation_sample.csv", dtype=str).fillna("").to_json(orient="records", force_ascii=False)),
     }
 
 
@@ -58,7 +59,7 @@ select { font:inherit; padding:3px 6px; } footer { padding:10px 28px 24px; font-
 </style></head><body>
 <header><h1>RWS TrainAI: what a French AI data specialist should check before a judgement counts</h1>
 <p class="sub">Public data on RWS TrainAI and the job, then a simulated 4-week French annotation project on 1,422 real items of the public Aya dataset. <a href="../report/rws_annotation_qa_case_study.pdf">Read the report (PDF)</a></p></header>
-<nav><button data-t="t1" class="on">RWS &amp; the job</button><button data-t="t2">Batch quality</button><button data-t="t3">Annotator review</button></nav>
+<nav><button data-t="t1" class="on">RWS &amp; the job</button><button data-t="t2">Batch quality</button><button data-t="t3">Annotator review</button><button data-t="t4">Annotation sample</button></nav>
 <main>
 <section id="t1" class="tab on">
   <div class="kpis" id="k1"></div>
@@ -93,6 +94,14 @@ select { font:inherit; padding:3px 6px; } footer { padding:10px 28px 24px; font-
     <div class="card"><h2>Information leak: accuracy with and without the qa_hint column <span class="tag sim">SIMULATED</span></h2><div id="lk" class="plot"></div>
       <div id="rank"></div></div>
   </div>
+</section>
+<section id="t4" class="tab">
+  <div class="card" style="margin-top:12px"><h2><span>Worked sample: 20 constructed French items, judged with the sample guidelines (counting rule v2)
+    <select id="stask"><option value="all">all tasks</option><option>pairwise</option><option>counting</option><option>labels</option></select></span>
+    <span class="tag sim">CONSTRUCTED</span></h2>
+    <p>None of these items comes from the Aya dataset; they contain no person names. Each judgement gives the answer and a one-line reason,
+    as in a review queue. Guidelines: <a href="https://github.com/albt-france/rws-trainai-annotation-qa-case-study/blob/main/docs/annotation_guidelines.md">docs/annotation_guidelines.md</a>.</p>
+    <div id="sample"></div></div>
 </section>
 </main>
 <footer>Independent case study based on public data · not affiliated with or endorsed by RWS · annotators A01-A12 are fictitious · Aya dataset (Apache-2.0) used through item ids and computed features only.</footer>
@@ -171,6 +180,12 @@ Plotly.newPlot('lk', [{type:'bar', x:['A11, hint shown','A11, no hint','others, 
   L({yaxis:{tickformat:'.0%', range:[0,1.15]}, showlegend:false}), cfg);
 document.getElementById('rank').innerHTML = '<p>Rank on gold accuracy, with and without the leaked items:</p><table><tr><th>Annotator</th><th>n</th><th>Accuracy (clean)</th><th>Rank clean</th><th>Rank if hinted kept</th></tr>' +
   D.acc.map(r=>`<tr${r.annotator_id==='A11'?' style="color:#9A3B12;font-weight:600"':''}><td>${r.annotator_id}</td><td>${r.n}</td><td>${pct(r.accuracy)}</td><td>${r.rank_clean}</td><td>${r.rank_if_hinted_kept}</td></tr>`).join('') + '</table>';
+// ---- tab 4
+function sample() { const t = document.getElementById('stask').value, rows = D.sample.filter(r => t==='all' || r.task===t);
+  document.getElementById('sample').innerHTML = '<table><tr><th>Item</th><th>Task</th><th>Prompt</th><th>Output(s)</th><th>Answer</th><th>Why</th></tr>' +
+    rows.map(r => `<tr><td>${r.item_id}</td><td>${r.task}</td><td>${r.prompt}</td><td>${r.output_b ? '<b>A:</b> '+r.output_a+'<br><b>B:</b> '+r.output_b : r.output_a}</td>` +
+      `<td><b>${r.answer}</b>${r.confidence ? '<br>conf. '+r.confidence+'/5' : ''}</td><td>${r.rationale}</td></tr>`).join('') + '</table>'; }
+document.getElementById('stask').onchange = sample; sample();
 </script></body></html>"""
 
 

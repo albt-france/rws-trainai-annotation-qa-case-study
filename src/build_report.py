@@ -89,7 +89,7 @@ def p0():
         {card(f'''<h2>Method</h2><p>Real part: RWS TrainAI facts (as stated by RWS), the RWS Lever job board, Eurostat AI adoption, and {H['aya_items']:,} French
           items of the public Aya dataset (texts not republished). Simulated part: 12 fictitious annotators judge those items for 4 weeks in three
           tasks: {H['judgements']:,} judgements after cleaning. DuckDB SQL (14 tests) and Python: gold accuracy, Cohen's kappa, Krippendorff's alpha,
-          bootstrap and Wilson intervals, Bonferroni-adjusted flags.</p>''', "auto")}
+          bootstrap and Wilson intervals, Bonferroni-adjusted flags. A worked sample of 20 constructed French items shows the three tasks done by hand.</p>''', "auto")}
       </div>
     </div>"""
     return page(0, "A batch is ready when the export is clean, the answer is hidden, and accuracy, agreement, position and drift are checked per person",
@@ -119,7 +119,7 @@ def p1():
         <tr><td>Profile</td><td>Native-level French; English B2-C2. A plus: ML tasks, data collection and preparation, data evaluation and QA, annotation</td></tr></table>''')}
       {card('''<h2>The tasks of the posting, and where this study covers them</h2><table class="small">
         <tr><th>Task</th><th>In this study</th></tr>
-        <tr><td>T1 Data collection, evaluation and annotation</td><td>Public data collected through APIs; 1,422 real items annotated in the simulation</td></tr>
+        <tr><td>T1 Data collection, evaluation and annotation</td><td>Public data collected through APIs; 1,422 real items annotated in the simulation; a worked sample of 20 constructed items</td></tr>
         <tr><td>T2 Pairwise comparisons</td><td>Page 2: gold accuracy, position bias, daily agreement</td></tr>
         <tr><td>T3 Counting tasks</td><td>Page 3: drift after the guideline change</td></tr>
         <tr><td>T4 Labelling and tagging</td><td>Page 3: five quality labels, Simpson's paradox, leak</td></tr>

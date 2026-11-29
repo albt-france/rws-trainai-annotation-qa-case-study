@@ -26,6 +26,10 @@ agreement, position bias, drift after a guideline change) separate a good batch 
 4. **Do not escalate a small batch.** Wednesday 14 Oct has the lowest pairwise kappa (0.43), but on 14 items its 95%
    interval (0.06-0.80) covers the 0.76 baseline. Logged, not escalated: 0 of 28 days escalated.
 
+**Worked annotation sample:** 20 constructed French items (8 pairwise, 6 counting, 6 labels) judged with the sample
+guidelines, each with its answer and a one-line reason: [docs/annotation_sample.md](docs/annotation_sample.md)
+(also in the dashboard, tab "Annotation sample").
+
 ![Dashboard, tab "RWS & the job"](site/img/dashboard.png)
 
 ## The job, in brief (PUBLIC DATA, read 29 Nov 2026)
@@ -55,7 +59,8 @@ agreement, position bias, drift after a guideline change) separate a good batch 
   below n = 30.
 - **Checks** (`src/compare_truth.py`): the six events are detected from the outputs only; the answer key is kept private.
 - **Business documents:** [annotation guidelines](docs/annotation_guidelines.md) for the three tasks (constructed
-  examples), [QA checklist](docs/qa_checklist.md), [data issues log](docs/data_issues_log.md).
+  examples), [worked annotation sample](docs/annotation_sample.md), [QA checklist](docs/qa_checklist.md),
+  [data issues log](docs/data_issues_log.md).
 - AI-assisted workflow: I used Claude, mainly to write scripts faster. I drove the project: I defined the questions, chose and validated the data sources, made the analytical decisions and checked every result.
 
 ## How to re-run
@@ -65,7 +70,7 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-`run_all.py` runs, in order: `src/simulate_annotation.py` → `src/run_sql.py` (SQL + tests) → `src/agreement.py` →
+`run_all.py` runs, in order: `src/annotation_sample.py` → `src/simulate_annotation.py` → `src/run_sql.py` (SQL + tests) → `src/agreement.py` →
 `src/compare_truth.py` → `src/build_notebook.py` → `src/build_report.py` (needs Edge or Chrome) → `src/build_dashboard.py`.
 To call the public APIs again first: `python run_all.py --collect` (the Lever board changes every day).
 The notebook is [notebooks/rws_annotation_qa.ipynb](notebooks/rws_annotation_qa.ipynb). The dashboard loads Plotly
